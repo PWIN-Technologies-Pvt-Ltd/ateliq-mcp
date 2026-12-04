@@ -1,0 +1,45 @@
+{
+  "name": "ateliq-mcp",
+  "version": "1.0.1",
+  "description": "Ateliq MCP server: search ateliq.co, get Ateliq products, prices and AI agents for fashion and jewellery brands, and request a demo. Runs over stdio with npx; no key needed.",
+  "mcpName": "co.ateliq/mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ateliq",
+    "fashion",
+    "jewellery",
+    "virtual-try-on",
+    "retail",
+    "ai-agents"
+  ],
+  "homepage": "https://ateliq.co/docs/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PWIN-Technologies-Pvt-Ltd/ateliq-agent-plugin.git",
+    "directory": "packages/ateliq-mcp"
+  },
+  "bugs": {
+    "url": "https://ateliq.co/contact/",
+    "email": "pb@ateliq.co"
+  },
+  "license": "MIT",
+  "author": "PWIN Technologies Pvt Ltd (https://ateliq.co)",
+  "bin": {
+    "ateliq-mcp": "bin/ateliq-mcp.js"
+  },
+  "main": "lib/relay.js",
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
