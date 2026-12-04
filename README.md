@@ -4,6 +4,14 @@
 
 Official MCP server for Ateliq. Remote: `https://ateliq.co/api/mcp` (Streamable HTTP, no key). Local: `npx -y ateliq-mcp`. Documentation: [ateliq.co/docs/mcp](https://ateliq.co/docs/mcp/).
 
+![ChatGPT answering questions about Ateliq with the Ateliq MCP server: what it does for a jewellery store, prices in an interactive card, and today's 22k gold price](media/chatgpt-ateliq-mcp.gif)
+
+*ChatGPT with the Ateliq MCP server added as a connector (2x speed): it explains Ateliq for a jewellery store, shows prices in the server's pricing card, and reads today's gold price.*
+
+<p><img src="media/mcp-inspector.gif" alt="The official MCP Inspector CLI listing the nine Ateliq tools over npx -y ateliq-mcp and calling get_gold_price" width="720"></p>
+
+*`npx -y ateliq-mcp` with the official MCP Inspector: the nine tools, then a live `get_gold_price` call.*
+
 The MCP server for [Ateliq](https://ateliq.co), AI for fashion and jewellery brands: an in-store AI stylist with live try-on (the Ateliq Mirror and Counter) and twelve AI agents for trends, design, shoots and campaigns.
 
 Ask your agent about Ateliq and it can search ateliq.co, read any page, list products and agents, quote current prices, read the gold spot price, and request a demo for you. No key is needed.
@@ -55,6 +63,12 @@ VS Code (`.vscode/mcp.json`):
 - `--version`, `--help`.
 
 Needs Node 18 or later. Logs go to stderr; stdout carries only MCP messages.
+
+## The pricing card
+
+`get_ateliq_pricing` also returns an MCP App view, so hosts that render MCP Apps, such as ChatGPT, show the plans as a card:
+
+<p><img src="media/chatgpt-pricing-card.png" alt="Ateliq pricing card rendered by ChatGPT from the get_ateliq_pricing tool: Starter $299, Scale $1,499, Enterprise custom" width="720"></p>
 
 ## Links
 
