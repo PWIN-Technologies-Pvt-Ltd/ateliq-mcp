@@ -4,6 +4,8 @@
 
 Official MCP server for Ateliq. Remote: `https://ateliq.co/api/mcp` (Streamable HTTP, no key). Local: `npx -y ateliq-mcp`. Documentation: [ateliq.co/docs/mcp](https://ateliq.co/docs/mcp/).
 
+[![Ateliq MCP server](https://mcprush.com/badge/ateliq-mcp/card.svg)](https://mcprush.com/to/ateliq-mcp?ref=badge)
+
 ![ChatGPT answering questions about Ateliq with the Ateliq MCP server: what it does for a jewellery store, prices in an interactive card, and today's 22k gold price](media/chatgpt-ateliq-mcp.gif)
 
 *ChatGPT with the Ateliq MCP server added as a connector (2x speed): it explains Ateliq for a jewellery store, shows prices in the server's pricing card, and reads today's gold price.*
